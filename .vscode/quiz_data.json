@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["London", "Berlin", "Paris", "Madrid"],
+    "answer": "Paris"
+  },
+  {
+    "question": "Which programming language is used with Tkinter?",
+    "options": ["Java", "Python", "C++", "JavaScript"],
+    "answer": "Python"
+  }
+]
